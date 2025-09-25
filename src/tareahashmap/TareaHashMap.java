@@ -15,27 +15,27 @@ public class TareaHashMap {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-         // 1. Crear el mapa
+         // 1. se crea el mapa
         HashMap<String, Object> informacionPersonal = new HashMap<>();
-        informacionPersonal.put("nombre", "Carlos");
-        informacionPersonal.put("edad", 25);
+        informacionPersonal.put("nombre", "maximiliano");
+        informacionPersonal.put("edad", 26);
         informacionPersonal.put("ciudad", "Madrid");
         
-         // 2. Acceder y modificar valores
+
         System.out.println("Ciudad actual: " + informacionPersonal.get("ciudad"));
-        informacionPersonal.put("ciudad", "Barcelona"); // cambia la ciudad
-        informacionPersonal.put("profesion", "Ingeniero"); // agrega la profesión
+        informacionPersonal.put("ciudad", "Barcelona");
+        informacionPersonal.put("profesion", "Ingeniero");
         
          
-         // 3. Verificar existencia de claves
+        
         if (!informacionPersonal.containsKey("telefono")) {
             informacionPersonal.putIfAbsent("telefono", "123-456-789");
             
          }
-         // 4. Eliminar una clave
+   
         informacionPersonal.remove("edad");
 
-        // 5. Imprimir el resultado final
+        // Se Imprime el resultado final
         System.out.println("\nContenido final del HashMap:");
         for (String clave : informacionPersonal.keySet()) {
             System.out.println(clave + " -> " + informacionPersonal.get(clave));
